@@ -243,12 +243,26 @@ def _strategy_name(strategy) -> str | None:
 
 
 def _redact_attributes(attributes: dict[str, Any]) -> dict[str, Any]:
-    safe = {}
+    safe: dict[str, Any] = {}
     for key, value in attributes.items():
         if _is_sensitive_attribute_key(key):
             continue
-        safe[key] = value
+        safe[key] = _redact_value(value)
     return safe
+
+
+def _redact_value(value: Any) -> Any:
+    """Redact nested telemetry values without mutating application objects."""
+
+    if isinstance(value, Mapping):
+        return _redact_attributes(dict(value))
+    if isinstance(value, list):
+        return [_redact_value(item) for item in value]
+    if isinstance(value, tuple):
+        return tuple(_redact_value(item) for item in value)
+    if isinstance(value, set):
+        return {_redact_value(item) for item in value}
+    return value
 
 
 def _is_sensitive_attribute_key(key: str) -> bool:
