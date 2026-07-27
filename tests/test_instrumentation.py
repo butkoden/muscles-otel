@@ -160,6 +160,26 @@ def test_redaction_keeps_safe_plural_document_attributes():
     }
 
 
+def test_redaction_is_recursive_for_nested_payloads_and_sequences():
+    tracer = MusclesTracer(enabled=True)
+
+    tracer.instrument_call(
+        "muscles.ai.retrieve",
+        lambda: "ok",
+        request={
+            "query": "private query",
+            "safe": "kept",
+            "nested": {"token": "private token", "count": 2},
+        },
+        items=[{"prompt": "private prompt", "rank": 1}],
+    )
+
+    assert tracer.records[0].attributes == {
+        "request": {"safe": "kept", "nested": {"count": 2}},
+        "items": [{"rank": 1}],
+    }
+
+
 def test_strategy_mixin_creates_strategy_execute_span():
     tracer = MusclesTracer(enabled=True)
     strategy = _TracedStrategy()
