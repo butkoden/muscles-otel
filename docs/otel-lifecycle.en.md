@@ -15,7 +15,7 @@ Install the package once during application bootstrap:
 
 ```python
 from muscles import TelemetryProvider, install_package
-from muscles_otel import OtelPackage
+from muscles.otel import OtelPackage
 
 app = App()
 tracer = install_package(
@@ -57,7 +57,7 @@ with telemetry.span("muscles.server.dispatch", **{"http.route": "/ready"}) as sp
 
 ## Use From Other Packages
 
-Framework packages should not import `muscles_otel` directly. They should depend
+Framework packages should not import `muscles.otel` directly. They should depend
 only on the core telemetry contract:
 
 ```python
@@ -168,7 +168,7 @@ the same lifecycle installer when `muscles` core is present:
 
 ```python
 from muscles import TelemetryProvider
-from muscles_otel import init_package
+from muscles.otel import init_package
 
 tracer = init_package(app, {"enabled": True})
 telemetry = app.container.resolve(TelemetryProvider)

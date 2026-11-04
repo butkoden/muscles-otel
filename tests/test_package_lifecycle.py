@@ -13,8 +13,8 @@ from muscles import (
     resolve_telemetry,
 )
 
-import muscles_otel.package as package_module
-from muscles_otel import MusclesTracer, OtelPackage, init_package
+import muscles.otel.package as package_module
+from muscles.otel import MusclesTracer, OtelPackage, init_package
 
 
 def test_otel_package_implements_full_lifecycle_contract():

@@ -1,0 +1,35 @@
+{
+  "last_sync_commit": "81899a4883485e05c3753551b98cfaab4b583b08",
+  "total_pages": 13,
+  "docs_mode": "deterministic",
+  "docs_enabled": false,
+  "phase_timings": {
+    "traverse": 146.51,
+    "co_change": 0.77,
+    "git": 148.17,
+    "parse": 3.4,
+    "graph.imports": 0.0,
+    "graph.type_refs": 0.0,
+    "graph.heritage": 0.0,
+    "graph.calls": 0.0,
+    "dynamic_hints": 0.01,
+    "graph.metrics": 0.01,
+    "graph.communities": 0.01,
+    "external_systems": 0.01,
+    "dead_code": 0.03,
+    "decisions": 0.01,
+    "health": 0.13,
+    "knowledge_graph.skeleton": 0.0,
+    "graph.flows": 0.0
+  },
+  "knowledge_graph": {
+    "version": "1.0.0",
+    "node_count": 33,
+    "layer_count": 4,
+    "tour_steps": 5,
+    "has_summaries": true,
+    "fingerprint": "ee66b767cdaeb885"
+  },
+  "store_format_version": 2,
+  "written_by_version": "0.39.0"
+}

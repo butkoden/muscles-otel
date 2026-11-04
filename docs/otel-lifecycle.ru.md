@@ -15,7 +15,7 @@ vendor backend.
 
 ```python
 from muscles import TelemetryProvider, install_package
-from muscles_otel import OtelPackage
+from muscles.otel import OtelPackage
 
 app = App()
 tracer = install_package(
@@ -58,7 +58,7 @@ with telemetry.span("muscles.server.dispatch", **{"http.route": "/ready"}) as sp
 
 ## Использование из других пакетов
 
-Framework packages не должны импортировать `muscles_otel` напрямую. Им нужен
+Framework packages не должны импортировать `muscles.otel` напрямую. Им нужен
 только core-контракт telemetry:
 
 ```python
@@ -170,7 +170,7 @@ lifecycle installer:
 
 ```python
 from muscles import TelemetryProvider
-from muscles_otel import init_package
+from muscles.otel import init_package
 
 tracer = init_package(app, {"enabled": True})
 telemetry = app.container.resolve(TelemetryProvider)

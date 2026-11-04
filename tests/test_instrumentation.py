@@ -12,7 +12,7 @@ from muscles.core import (
     register_action,
 )
 
-from muscles_otel import (
+from muscles.otel import (
     MusclesTracer,
     OtelContextMixin,
     OtelStrategyMixin,

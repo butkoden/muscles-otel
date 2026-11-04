@@ -4,10 +4,10 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "muscles-otel"
-version = "1.0.1"
+version = "2.0.0"
 description = "OpenTelemetry integration for Muscles lifecycle"
 readme = "README.md"
-license = "MIT"
+license = {text = "MIT"}
 requires-python = ">=3.10"
 dependencies = ["muscles>=1.0.0rc1,<2.0.0"]
 
@@ -20,8 +20,15 @@ Releases = "https://github.com/butkoden/muscles-otel/releases"
 "muscles" = "https://pypi.org/project/muscles/"
 "muscles-asgi" = "https://pypi.org/project/muscles-asgi/"
 "muscles-wsgi" = "https://pypi.org/project/muscles-wsgi/"
-"muscles-sql" = "https://pypi.org/project/muscles-sql/"
+"muscles-data-sql" = "https://pypi.org/project/muscles-data-sql/"
 "muscles-benchmarks" = "https://pypi.org/project/muscles-benchmarks/"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["muscles.otel*"]

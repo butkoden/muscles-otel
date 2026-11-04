@@ -34,7 +34,7 @@ without changing packages that already use `resolve_telemetry(app)`.
 - [`muscles`](https://github.com/butkoden/muscles) - core lifecycle, context, actions and dispatcher hooks.
 - [`muscles-asgi`](https://github.com/butkoden/muscles-asgi) - ASGI runtime spans and server dispatch surfaces.
 - [`muscles-wsgi`](https://github.com/butkoden/muscles-wsgi) - WSGI runtime spans and server dispatch surfaces.
-- [`muscles-sql`](https://github.com/butkoden/muscles-sql) - SQL flows that can be traced by application instrumentation.
+- [`muscles-data-sql`](https://github.com/butkoden/muscles-data-sql) - native SQL flows that can be traced by application instrumentation.
 - [`muscles-benchmarks`](https://github.com/butkoden/muscles-benchmarks) - observability overhead regression checks.
 
 ## Concept Guardrails
@@ -48,13 +48,7 @@ without changing packages that already use `resolve_telemetry(app)`.
 - Sensitive data must be redacted by default.
 - Instrumentation must not own business dispatch or call handlers twice.
 
-## Initial Goal
-
-Provide opt-in tracing helpers and strategy/server/action hooks for core Muscles
-lifecycle events with tests proving that disabled instrumentation is cheap and
-enabled instrumentation explains real action flow.
-
-## Current Stage (Issue #1)
+## Implemented Features
 
 Implemented opt-in lifecycle instrumentation:
 
@@ -91,7 +85,7 @@ from muscles import (
     inspect_application,
     install_package,
 )
-from muscles_otel import OtelPackage, init_package
+from muscles.otel import OtelPackage, init_package
 
 app = App()
 tracer = install_package(
@@ -115,7 +109,7 @@ doctor = doctor_application(app)
 and delegates to the same core lifecycle installer.
 
 Framework packages such as `muscles-ai` and `muscles-documents` must not import
-`muscles_otel` directly. They resolve telemetry through Muscles core:
+`muscles.otel` directly. They resolve telemetry through Muscles core:
 
 ```python
 from muscles import resolve_telemetry

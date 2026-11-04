@@ -1,0 +1,762 @@
+{
+  "version": "1.0.0",
+  "schema_version": 1,
+  "project": {
+    "name": "muscles-otel",
+    "is_monorepo": false,
+    "total_files": 13,
+    "entry_points": [],
+    "tech_stack": [
+      {
+        "name": "Python",
+        "version": null,
+        "category": "language"
+      }
+    ],
+    "entry_candidates": [],
+    "graph_mode": "flow"
+  },
+  "nodes": [
+    {
+      "id": "class:src/muscles_otel/instrumentation.py:MusclesTracer",
+      "type": "class",
+      "filePath": "src/muscles_otel/instrumentation.py",
+      "name": "MusclesTracer",
+      "language": "python",
+      "tags": [],
+      "summary": ""
+    },
+    {
+      "id": "class:src/muscles_otel/instrumentation.py:OtelContextMixin",
+      "type": "class",
+      "filePath": "src/muscles_otel/instrumentation.py",
+      "name": "OtelContextMixin",
+      "language": "python",
+      "tags": [],
+      "summary": ""
+    },
+    {
+      "id": "class:src/muscles_otel/instrumentation.py:OtelStrategyMixin",
+      "type": "class",
+      "filePath": "src/muscles_otel/instrumentation.py",
+      "name": "OtelStrategyMixin",
+      "language": "python",
+      "tags": [],
+      "summary": ""
+    },
+    {
+      "id": "class:src/muscles_otel/instrumentation.py:SpanRecord",
+      "type": "class",
+      "filePath": "src/muscles_otel/instrumentation.py",
+      "name": "SpanRecord",
+      "language": "python",
+      "tags": [],
+      "summary": ""
+    },
+    {
+      "id": "class:src/muscles_otel/instrumentation.py:_Executable",
+      "type": "class",
+      "filePath": "src/muscles_otel/instrumentation.py",
+      "name": "_Executable",
+      "language": "python",
+      "tags": [],
+      "summary": ""
+    },
+    {
+      "id": "file:.github/workflows/ci.yml",
+      "type": "pipeline",
+      "filePath": ".github/workflows/ci.yml",
+      "language": "yaml",
+      "symbolCount": 0,
+      "lineCount": 11,
+      "complexity": "simple",
+      "pagerank": 0.04867,
+      "communityId": 2,
+      "tags": [
+        "config",
+        "ci"
+      ],
+      "summary": "GitHub Actions CI/CD workflow definition."
+    },
+    {
+      "id": "file:.github/workflows/release.yml",
+      "type": "pipeline",
+      "filePath": ".github/workflows/release.yml",
+      "language": "yaml",
+      "symbolCount": 0,
+      "lineCount": 24,
+      "complexity": "simple",
+      "pagerank": 0.04867,
+      "communityId": 3,
+      "tags": [
+        "config",
+        "ci"
+      ],
+      "summary": "GitHub Actions CI/CD workflow definition."
+    },
+    {
+      "id": "file:README.md",
+      "type": "document",
+      "filePath": "README.md",
+      "language": "markdown",
+      "symbolCount": 0,
+      "lineCount": 174,
+      "complexity": "moderate",
+      "pagerank": 0.04867,
+      "communityId": 4,
+      "tags": [],
+      "summary": "Project overview and entry point for new readers."
+    },
+    {
+      "id": "file:docs/otel-lifecycle.en.md",
+      "type": "document",
+      "filePath": "docs/otel-lifecycle.en.md",
+      "language": "markdown",
+      "symbolCount": 0,
+      "lineCount": 125,
+      "complexity": "moderate",
+      "pagerank": 0.04867,
+      "communityId": 5,
+      "tags": [],
+      "summary": "Documentation: otel-lifecycle.en.md."
+    },
+    {
+      "id": "file:docs/otel-lifecycle.ru.md",
+      "type": "document",
+      "filePath": "docs/otel-lifecycle.ru.md",
+      "language": "markdown",
+      "symbolCount": 0,
+      "lineCount": 154,
+      "complexity": "moderate",
+      "pagerank": 0.04867,
+      "communityId": 6,
+      "tags": [],
+      "summary": "Documentation: otel-lifecycle.ru.md."
+    },
+    {
+      "id": "file:docs/release-candidate.md",
+      "type": "document",
+      "filePath": "docs/release-candidate.md",
+      "language": "markdown",
+      "symbolCount": 0,
+      "lineCount": 12,
+      "complexity": "simple",
+      "pagerank": 0.04867,
+      "communityId": 7,
+      "tags": [],
+      "summary": "Documentation: release-candidate.md."
+    },
+    {
+      "id": "file:examples/run_package_lifecycle.py",
+      "type": "file",
+      "filePath": "examples/run_package_lifecycle.py",
+      "language": "python",
+      "symbolCount": 1,
+      "lineCount": 19,
+      "complexity": "simple",
+      "pagerank": 0.04867,
+      "communityId": 0,
+      "tags": [],
+      "summary": "Docs & Tooling module run_package_lifecycle defining main.",
+      "primaryOwner": "Denis Butko"
+    },
+    {
+      "id": "file:pyproject.toml",
+      "type": "config",
+      "filePath": "pyproject.toml",
+      "language": "toml",
+      "symbolCount": 0,
+      "lineCount": 23,
+      "complexity": "simple",
+      "pagerank": 0.04867,
+      "communityId": 8,
+      "tags": [
+        "config"
+      ],
+      "summary": "Python project metadata, dependencies, and build configuration."
+    },
+    {
+      "id": "file:src/muscles_otel/__init__.py",
+      "type": "file",
+      "filePath": "src/muscles_otel/__init__.py",
+      "language": "python",
+      "symbolCount": 1,
+      "lineCount": 10,
+      "complexity": "simple",
+      "pagerank": 0.152095,
+      "communityId": 0,
+      "tags": [],
+      "summary": "Application module __init__ (1 symbols).",
+      "primaryOwner": "Denis Butko"
+    },
+    {
+      "id": "file:src/muscles_otel/instrumentation.py",
+      "type": "file",
+      "filePath": "src/muscles_otel/instrumentation.py",
+      "language": "python",
+      "symbolCount": 23,
+      "lineCount": 223,
+      "complexity": "complex",
+      "pagerank": 0.227208,
+      "communityId": 1,
+      "tags": [],
+      "summary": "Application module instrumentation defining _Executable, execute, SpanRecord.",
+      "primaryOwner": "Denis Butko"
+    },
+    {
+      "id": "file:src/muscles_otel/package.py",
+      "type": "file",
+      "filePath": "src/muscles_otel/package.py",
+      "language": "python",
+      "symbolCount": 21,
+      "lineCount": 158,
+      "complexity": "complex",
+      "pagerank": 0.133996,
+      "communityId": 1,
+      "tags": [],
+      "summary": "Application module package defining OtelPackage, build_runtime, services.",
+      "primaryOwner": "Denis Butko"
+    },
+    {
+      "id": "file:tests/test_instrumentation.py",
+      "type": "file",
+      "filePath": "tests/test_instrumentation.py",
+      "language": "python",
+      "symbolCount": 26,
+      "lineCount": 270,
+      "complexity": "complex",
+      "pagerank": 0.04867,
+      "communityId": 0,
+      "tags": [
+        "test"
+      ],
+      "summary": "Tests for instrumentation.",
+      "primaryOwner": "Denis Butko"
+    },
+    {
+      "id": "file:tests/test_package_lifecycle.py",
+      "type": "file",
+      "filePath": "tests/test_package_lifecycle.py",
+      "language": "python",
+      "symbolCount": 7,
+      "lineCount": 92,
+      "complexity": "moderate",
+      "pagerank": 0.04867,
+      "communityId": 0,
+      "tags": [
+        "test"
+      ],
+      "summary": "Tests for package_lifecycle.",
+      "primaryOwner": "Denis Butko"
+    },
+    {
+      "id": "function:src/muscles_otel/instrumentation.py:__init__",
+      "type": "function",
+      "filePath": "src/muscles_otel/instrumentation.py",
+      "name": "__init__",
+      "language": "python",
+      "tags": [],
+      "summary": ""
+    },
+    {
+      "id": "function:src/muscles_otel/instrumentation.py:_action_attributes",
+      "type": "function",
+      "filePath": "src/muscles_otel/instrumentation.py",
+      "name": "_action_attributes",
+      "language": "python",
+      "tags": [],
+      "summary": ""
+    },
+    {
+      "id": "function:src/muscles_otel/instrumentation.py:_action_context",
+      "type": "function",
+      "filePath": "src/muscles_otel/instrumentation.py",
+      "name": "_action_context",
+      "language": "python",
+      "tags": [],
+      "summary": ""
+    },
+    {
+      "id": "function:src/muscles_otel/instrumentation.py:_app_name",
+      "type": "function",
+      "filePath": "src/muscles_otel/instrumentation.py",
+      "name": "_app_name",
+      "language": "python",
+      "tags": [],
+      "summary": ""
+    },
+    {
+      "id": "function:src/muscles_otel/instrumentation.py:_is_sensitive_attribute_key",
+      "type": "function",
+      "filePath": "src/muscles_otel/instrumentation.py",
+      "name": "_is_sensitive_attribute_key",
+      "language": "python",
+      "tags": [],
+      "summary": ""
+    },
+    {
+      "id": "function:src/muscles_otel/instrumentation.py:_is_stream_result",
+      "type": "function",
+      "filePath": "src/muscles_otel/instrumentation.py",
+      "name": "_is_stream_result",
+      "language": "python",
+      "tags": [],
+      "summary": ""
+    },
+    {
+      "id": "function:src/muscles_otel/instrumentation.py:_redact_attributes",
+      "type": "function",
+      "filePath": "src/muscles_otel/instrumentation.py",
+      "name": "_redact_attributes",
+      "language": "python",
+      "tags": [],
+      "summary": ""
+    },
+    {
+      "id": "function:src/muscles_otel/instrumentation.py:_redact_value",
+      "type": "function",
+      "filePath": "src/muscles_otel/instrumentation.py",
+      "name": "_redact_value",
+      "language": "python",
+      "tags": [],
+      "summary": ""
+    },
+    {
+      "id": "function:src/muscles_otel/instrumentation.py:_strategy_name",
+      "type": "function",
+      "filePath": "src/muscles_otel/instrumentation.py",
+      "name": "_strategy_name",
+      "language": "python",
+      "tags": [],
+      "summary": ""
+    },
+    {
+      "id": "function:src/muscles_otel/instrumentation.py:execute",
+      "type": "function",
+      "filePath": "src/muscles_otel/instrumentation.py",
+      "name": "execute",
+      "language": "python",
+      "tags": [],
+      "summary": ""
+    },
+    {
+      "id": "function:src/muscles_otel/instrumentation.py:find",
+      "type": "function",
+      "filePath": "src/muscles_otel/instrumentation.py",
+      "name": "find",
+      "language": "python",
+      "tags": [],
+      "summary": ""
+    },
+    {
+      "id": "function:src/muscles_otel/instrumentation.py:instrument_action_dispatch",
+      "type": "function",
+      "filePath": "src/muscles_otel/instrumentation.py",
+      "name": "instrument_action_dispatch",
+      "language": "python",
+      "tags": [],
+      "summary": ""
+    },
+    {
+      "id": "function:src/muscles_otel/instrumentation.py:instrument_call",
+      "type": "function",
+      "filePath": "src/muscles_otel/instrumentation.py",
+      "name": "instrument_call",
+      "language": "python",
+      "tags": [],
+      "summary": ""
+    },
+    {
+      "id": "function:src/muscles_otel/instrumentation.py:instrument_server_dispatch",
+      "type": "function",
+      "filePath": "src/muscles_otel/instrumentation.py",
+      "name": "instrument_server_dispatch",
+      "language": "python",
+      "tags": [],
+      "summary": ""
+    },
+    {
+      "id": "function:src/muscles_otel/instrumentation.py:span",
+      "type": "function",
+      "filePath": "src/muscles_otel/instrumentation.py",
+      "name": "span",
+      "language": "python",
+      "tags": [],
+      "summary": ""
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:examples/run_package_lifecycle.py",
+      "target": "file:src/muscles_otel/__init__.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/__init__.py",
+      "target": "file:src/muscles_otel/instrumentation.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/__init__.py",
+      "target": "file:src/muscles_otel/package.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/instrumentation.py",
+      "target": "class:src/muscles_otel/instrumentation.py:MusclesTracer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/instrumentation.py",
+      "target": "class:src/muscles_otel/instrumentation.py:OtelContextMixin",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/instrumentation.py",
+      "target": "class:src/muscles_otel/instrumentation.py:OtelStrategyMixin",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/instrumentation.py",
+      "target": "class:src/muscles_otel/instrumentation.py:SpanRecord",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/instrumentation.py",
+      "target": "class:src/muscles_otel/instrumentation.py:_Executable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/instrumentation.py",
+      "target": "function:src/muscles_otel/instrumentation.py:__init__",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/instrumentation.py",
+      "target": "function:src/muscles_otel/instrumentation.py:_action_attributes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/instrumentation.py",
+      "target": "function:src/muscles_otel/instrumentation.py:_action_context",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/instrumentation.py",
+      "target": "function:src/muscles_otel/instrumentation.py:_app_name",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/instrumentation.py",
+      "target": "function:src/muscles_otel/instrumentation.py:_is_sensitive_attribute_key",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/instrumentation.py",
+      "target": "function:src/muscles_otel/instrumentation.py:_is_stream_result",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/instrumentation.py",
+      "target": "function:src/muscles_otel/instrumentation.py:_redact_attributes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/instrumentation.py",
+      "target": "function:src/muscles_otel/instrumentation.py:_redact_value",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/instrumentation.py",
+      "target": "function:src/muscles_otel/instrumentation.py:_strategy_name",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/instrumentation.py",
+      "target": "function:src/muscles_otel/instrumentation.py:execute",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/instrumentation.py",
+      "target": "function:src/muscles_otel/instrumentation.py:find",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/instrumentation.py",
+      "target": "function:src/muscles_otel/instrumentation.py:instrument_action_dispatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/instrumentation.py",
+      "target": "function:src/muscles_otel/instrumentation.py:instrument_call",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/instrumentation.py",
+      "target": "function:src/muscles_otel/instrumentation.py:instrument_server_dispatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/instrumentation.py",
+      "target": "function:src/muscles_otel/instrumentation.py:span",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/instrumentation.py::MusclesTracer",
+      "target": "function:src/muscles_otel/instrumentation.py:__init__",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/instrumentation.py::MusclesTracer",
+      "target": "function:src/muscles_otel/instrumentation.py:find",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/instrumentation.py::MusclesTracer",
+      "target": "function:src/muscles_otel/instrumentation.py:instrument_call",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/instrumentation.py::MusclesTracer",
+      "target": "function:src/muscles_otel/instrumentation.py:span",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/instrumentation.py::OtelContextMixin",
+      "target": "function:src/muscles_otel/instrumentation.py:execute",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/instrumentation.py::OtelStrategyMixin",
+      "target": "function:src/muscles_otel/instrumentation.py:execute",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/instrumentation.py::_Executable",
+      "target": "function:src/muscles_otel/instrumentation.py:execute",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/muscles_otel/package.py",
+      "target": "file:src/muscles_otel/instrumentation.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:tests/test_instrumentation.py",
+      "target": "file:src/muscles_otel/__init__.py",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:tests/test_package_lifecycle.py",
+      "target": "file:src/muscles_otel/__init__.py",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:tests/test_package_lifecycle.py",
+      "target": "file:src/muscles_otel/package.py",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 1.0
+    }
+  ],
+  "layers": [
+    {
+      "id": "layer:application",
+      "name": "Application",
+      "description": "",
+      "nodeIds": [
+        "file:README.md",
+        "file:pyproject.toml",
+        "file:src/muscles_otel/__init__.py",
+        "file:src/muscles_otel/instrumentation.py",
+        "file:src/muscles_otel/package.py"
+      ],
+      "display_order": 0,
+      "order_basis": "canonical"
+    },
+    {
+      "id": "layer:config",
+      "name": "Config",
+      "description": "",
+      "nodeIds": [
+        "file:.github/workflows/ci.yml",
+        "file:.github/workflows/release.yml"
+      ],
+      "display_order": 1,
+      "order_basis": "canonical"
+    },
+    {
+      "id": "layer:docs-tooling",
+      "name": "Docs & Tooling",
+      "description": "",
+      "nodeIds": [
+        "file:docs/otel-lifecycle.en.md",
+        "file:docs/otel-lifecycle.ru.md",
+        "file:docs/release-candidate.md",
+        "file:examples/run_package_lifecycle.py"
+      ],
+      "display_order": 2,
+      "order_basis": "canonical"
+    },
+    {
+      "id": "layer:test",
+      "name": "Test",
+      "description": "",
+      "nodeIds": [
+        "file:tests/test_instrumentation.py",
+        "file:tests/test_package_lifecycle.py"
+      ],
+      "display_order": 3,
+      "order_basis": "canonical"
+    }
+  ],
+  "tour": [
+    {
+      "order": 1,
+      "target_path": "README.md",
+      "page_type": "repo_overview",
+      "title": "README.md",
+      "depth": 0,
+      "kind": "overview",
+      "reason": "Start here for the end-to-end picture before diving into the code.",
+      "layer_id": "layer:application"
+    },
+    {
+      "order": 2,
+      "target_path": "src/muscles_otel/__init__.py",
+      "page_type": "file_page",
+      "title": "__init__.py",
+      "depth": 0,
+      "kind": "code",
+      "reason": "The walk's anchor \u2014 its imports fan out the widest in a repo with no single entry point.",
+      "layer_id": "layer:application"
+    },
+    {
+      "order": 3,
+      "target_path": "src/muscles_otel/instrumentation.py",
+      "page_type": "file_page",
+      "title": "instrumentation.py",
+      "depth": 1,
+      "kind": "code",
+      "reason": "Directly imported by the anchor above; a core collaborator.",
+      "layer_id": "layer:application"
+    },
+    {
+      "order": 4,
+      "target_path": "src/muscles_otel/package.py",
+      "page_type": "file_page",
+      "title": "package.py",
+      "depth": 1,
+      "kind": "code",
+      "reason": "Directly imported by the anchor above; a core collaborator.",
+      "layer_id": "layer:application"
+    },
+    {
+      "order": 5,
+      "target_path": "tests/test_instrumentation.py",
+      "page_type": "file_page",
+      "title": "test_instrumentation.py",
+      "depth": 2,
+      "kind": "code",
+      "reason": "The test suite \u2014 how the system's behavior is verified.",
+      "layer_id": "layer:test"
+    }
+  ],
+  "modules": [
+    {
+      "id": "module:application",
+      "name": "Application",
+      "path": "",
+      "layerId": "layer:application",
+      "nodeIds": [
+        "file:README.md",
+        "file:pyproject.toml",
+        "file:src/muscles_otel/__init__.py",
+        "file:src/muscles_otel/instrumentation.py",
+        "file:src/muscles_otel/package.py"
+      ],
+      "wholeLayer": true,
+      "language": "python"
+    },
+    {
+      "id": "module:docs-tooling",
+      "name": "Docs & Tooling",
+      "path": "",
+      "layerId": "layer:docs-tooling",
+      "nodeIds": [
+        "file:docs/otel-lifecycle.en.md",
+        "file:docs/otel-lifecycle.ru.md",
+        "file:docs/release-candidate.md",
+        "file:examples/run_package_lifecycle.py"
+      ],
+      "wholeLayer": true,
+      "language": "markdown"
+    }
+  ]
+}
